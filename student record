@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Record</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 70%;
+            margin: 20px auto;
+        }
+        table, th, td {
+            border: 1px solid black;
+        }
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        caption {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+    </style>
+</he
+
+    <table>
+        <caption>Table 5: Student Record<br>This is the students record</caption>
+        <tr>
+            <th rowspan="2">Induction / Lateral Entry</th>
+            <th colspan="2">Program</th>
+            <th rowspan="2">Name</th>
+        </tr>
+        <tr>
+            <th>Program Name</th>
+            <th>Program Year</th>
+        </tr>
+        <tr>
+            <td>12 July 2024</td>
+            <td>B.Tech (Dual Degree)</td>
+            <td>2024</td>
+            <td>Aman</td>
+        </tr>
+        <tr>
+            <td>12 July 2024</td>
+            <td>M.Tech (Dual Degree)</td>
+            <td>2024</td>
+            <td>Aman</td>
+        </tr>
+        <tr>
+            <td>Lateral Entry</td>
+            <td>B.Tech</td>
+            <td>2024</td>
+            <td>Rohit</td>
+        </tr>
+    </table>
+
+</body>
+</html>

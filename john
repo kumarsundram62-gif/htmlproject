@@ -1,0 +1,22 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Media Example</title>
+</head>
+<body>
+    <!-- Audio Example -->
+    <audio controls loop muted>
+        <source src="https://youtu.be/vgpH9go537Q?feature=shared" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <br><br>
+    
+    <!-- Video Example -->
+    <video controls width="600">
+        <source src="https://youtu.be/vgpH9go537Q?feature=shared" type="video/mp4">
+        Your browser does not support the video element.
+    </video>
+</body>
+</html>
